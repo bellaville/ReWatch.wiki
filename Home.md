@@ -1,1 +1,1 @@
-Welcome to the ReWatchWeb wiki!
+Welcome to the ReWatch wiki!
