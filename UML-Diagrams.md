@@ -3,3 +3,5 @@
 # Sequence Diagrams
 
 # Class Diagrams
+
+# Model Diagrams
