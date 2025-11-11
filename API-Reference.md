@@ -88,7 +88,7 @@ __Expects:__
 N/A
 
 __Returns__
-- `state` (ENUM: {STARTED, GAIT, GAITCOMPLETE, MEMORY, COMPLETE}): Current state of the current test
+- `state` (ENUM: {STARTED, GAIT, GAITCOMPLETE, MEMORY, COMPLETE}): Current state of the experiment
 
 ### 3.2 ⌚ `/api/experiment/{experimentID}/{state}/upload`
 
