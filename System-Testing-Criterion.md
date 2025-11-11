@@ -2,7 +2,7 @@
 
 Before moving forward with the program, we must know statistics about our watch that is unpublished, which includes things like accelerometer accuracy, timing drift and more. Below represents comprehensive testing that must be performed in order to ensure the truth of these.
 
-## 1. Sync Accuracy
+## 1. Time Sync Accuracy
 
 ### Background
 WearOS watches cannot have their system times modified by a third-party, meaning synching times between the server, the watch and the web browser can result in incorrect results.
@@ -61,3 +61,53 @@ No published results exist on the accuracy of the Galaxy Watch 7 accelerometer. 
 ### Outcomes
 The first 4 criterion ensure overall low readings from the watch accelerometers regardless of direction. Meanwhile, the 5th criterion tries to ensure that the acceleration is not skewed in any direction for each of the sensors. This would mean that, statically, the watch accelerometer appears accurate.
 
+## 3 Drop Accelerometer Accuracy
+
+### Background
+No published results exist on the accuracy of the Galaxy Watch 7 accelerometer. Checking the readings at a predictable acceleration can give a reference point of the accuracy of these measurements.
+
+### Pre-Testing Requirements
+- WearOS Watch
+- Tape Measure
+- Soft Surface, such as pillows
+
+### Test Steps
+1. Place the pillows on the ground
+2. Raise the watch to 4.9m above the surface of the pillows
+3. Begin watch data collection
+4. Drop the watch
+5. End watch data collection
+6. Repeat steps 2-5 4 more times
+
+### Passing Criterion
+1. 1 ± 0.02 Gs of acceleration should be observed during all tests
+2. The duration of the drops should be 1 ± 0.01 seconds
+
+### Outcomes
+These criterion ensure that the watch is correctly able to detect total applied acceleration on it, which helps confirms the accuracy of the sensors in applications such as wrist movements
+
+## 4 Oscillation Accelerometer Accuracy
+
+### Background
+No published results exist on the accuracy of the Galaxy Watch 7 accelerometer. Checking the readings during predictable movements can help assess it's efficacy.
+
+### Pre-Testing Requirements
+- WearOS Watch
+- Tape
+- Tape Measure
+- Metronome
+
+### Test Steps
+1. Place a piece of tape on the edge of a table
+2. Measure 50cm away, and place another piece of tape on the edge of the table there
+3. Begin the metronome at 60 beats per minute
+4. Begin data collection from the accelerometers in the watch at 100Hz
+5. Each second, tap one piece of tape, and then cycle to the other, and then return, for 60 seconds
+6. Stop data collection
+
+### Passing Criterion
+1. Total acceleration should peak and trough on average every 1 ± 0.05 seconds
+2. The double integral of acceleration should result in 0.5 ± 0.1 meters between two peaks or troughs
+
+### Outcomes
+These criterion ensure check the accuracy of the watch during a predictable movement
