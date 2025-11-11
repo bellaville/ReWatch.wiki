@@ -79,7 +79,21 @@ __Returns__
 
 ## 3. Data Endpoints
 
-### 3.1 ⌚ `/api/experiment/{experimentID}/{step}/upload`
+### 3.1 ⌚ `/api/experiment/{experimentID}/status`
+
+__Description:__
+This should be checked every second by the watch from the time the watch joins the experiment to when it's complete. The returned state indicates the current state of the project as seen in the state diagram.
+
+__Expects:__
+N/A
+
+__Returns__
+- `state` (ENUM: {STARTED, GAIT, GAITCOMPLETE, MEMORY, COMPLETE}): Current state of the current test
+
+### 3.2 ⌚ `/api/experiment/{experimentID}/{state}/upload`
+
+__Params:__
+- `state`: Current state of the test, as seen in state diagram
 
 __Expects:__
 - `data` (Array):
