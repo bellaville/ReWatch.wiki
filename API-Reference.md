@@ -67,15 +67,14 @@ N/A
 
 __Returns__
 - `status` (bool): Whether experiment exists or not
-- `progress` (ENUM): Current state of the experiment (should be just beginning)
 
-### 2.3 ⌚ `/api/experiment/{experimentID}/finalize`
+### 2.3 ⌚ `/api/experiment/{experimentID}/progress`
 
 __Expects:__
 N/A
 
 __Returns__
-- `success` (bool): Whether experiment was successfully finalized
+- `progress` (ENUM): Current state of the experiment (should be just beginning)
 
 ## 3. Data Endpoints
 
