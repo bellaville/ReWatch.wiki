@@ -76,6 +76,17 @@ N/A
 __Returns__
 - `progress` (ENUM): Current state of the experiment (should be just beginning)
 
+### 2.4 🩺 `/api/experiment/{experimentID}/next`
+
+__Description:__
+When the clinician progresses the state of the experiment into the next state. See diagram 1.1 for the sequence of states
+
+__Expects:__
+N/A
+
+__Returns__
+- `progress` (ENUM): Current state of the experiment
+
 ## 3. Data Endpoints
 
 ### 3.1 ⌚ `/api/experiment/{experimentID}/status`
