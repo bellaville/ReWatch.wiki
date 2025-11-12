@@ -8,6 +8,21 @@
 
 # 2.0 Sequence Diagrams
 
+## 2.1 Joining An Experiment
+<img width="614" height="471" alt="Capstone_Sequences-2 1 Joining-Experiment" src="https://github.com/user-attachments/assets/39a49211-93d5-49a6-830f-999afac7d035" />
+
+**Description:** First, a clinician creates an experiment in the database for the patient. Then, the patient enters the experiment ID on the watch and is successfully registered to participate.
+
+## 2.2 Checking Experiment Status
+<img width="621" height="382" alt="Capstone_Sequences-2 2 Check-Status" src="https://github.com/user-attachments/assets/7d8a8740-8b85-4a78-a7f0-62c8ae2f1e66" />
+
+**Description:** During the experiment, a thread sends pings every 1 second to the web app querying on the current experiment status, which is controlled by the clinician.
+
+## 2.3 Starting Gate Analysis
+<img width="685" height="481" alt="Capstone_Sequences-2 3 Gait Analysis" src="https://github.com/user-attachments/assets/1faec7ee-2a71-440c-bca5-40b71683d3a3" />
+
+**Description:** Upon the user getting up to walk around with the smart watch, the clinician will begin gait analysis. As seen in sequence 2.2, the watch will observe the state change, and will begin collecting data as a result
+
 # 3.0 Class Diagrams
 
 # 4.0 Model Diagrams
