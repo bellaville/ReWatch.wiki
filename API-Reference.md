@@ -26,7 +26,7 @@ __Returns__
 - 🍪 `auth` (str): JWT cookie for successful login (on success only)
 - `success` (bool): Status of account creation
 
-### 1.2 `/api/signup`
+### 1.2 `/api/signin`
 
 __Expects:__
 - `email` (str): Email for the account
