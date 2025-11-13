@@ -9,10 +9,9 @@ WearOS watches cannot have their system times modified by a third-party, meaning
 
 ### Pre-Testing Requirements
 - Middleman Server with Python and Dependencies
-- 2 external devices with access to
+- 2 devices with access to a web browser and Wi-Fi
 - Wi-Fi Connection
-- High Speed Screen
-
+- High Speed Camera
 
 ### Test Steps
 1. Connect the 2 browsing devices and server onto the same Wi-Fi connection
@@ -40,6 +39,7 @@ WearOS watches cannot have their system times modified by a third-party, meaning
 
 ### Passing Criterion
 1. Delay Std. Dev. < 8ms from the sender to the receiver
+2. Button display within 20ms of one another
 
 ### Outcomes
 This confirms that the network delay won't vary much when the watch and the web browser communicate with one another
