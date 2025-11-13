@@ -28,6 +28,10 @@
 
 **Description:** The web client and the watch use a handshake similar to PTP to establish a shared time delay despite differences in their internal clocks
 
+## 2.5 Short Term Memory Test
+<img width="643" height="771" alt="SYSC4907TimeSynching" src="https://github.com/user-attachments/assets/ed6b0291-afd5-4b96-912c-12643b1cffe7" />
+
+**Description:** This diagram outlines how customization settings are submitted, how memorization and comparison rounds are delivered, and how results are generated and returned to the user.
 
 # 3.0 Class Diagrams
 
