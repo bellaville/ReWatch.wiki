@@ -10,22 +10,33 @@ WearOS watches cannot have their system times modified by a third-party, meaning
 ### Pre-Testing Requirements
 - Middleman Server with Python and Dependencies
 - 2 external devices with access to
-- Wifi Connection
+- Wi-Fi Connection
+- High Speed Screen
+
 
 ### Test Steps
-1. Connect the WearOS watch, web browsing device, and server onto the same Wi-Fi connection
+1. Connect the 2 browsing devices and server onto the same Wi-Fi connection
 2. Start the middleman web server script `TimeSyncPassthrough.py`
 3. By checking the output of the script, enter the specified `IP:Port` into the a web browsing device
 4. In the second web browsing device, enter `IP:Port/sender`
-5. Press "begin"
-    a. The sender measures time t1, and sends a message to the middleman server
-    b. The middleman receives the websocket, and forwards it to the receiver
-    c. The receiver gets it and records time t2
-    d. The receiver records time t3, and sends a response with t2 and t3 to the middleman
-    e. The middleman forwards the message to the sender
-    f. The sender records packet t4, and saves the data
-    g. This repeats 10 times
-6. For each result, calculate travel delay with ((t2 - t1) + (t4 - t3)) / 2
+5. Press "begin":
+    - The sender measures time t1, and sends a message to the middleman server
+    - The middleman receives the websocket, and forwards it to the receiver
+    - The receiver gets it and records time t2
+    - The receiver records time t3, and sends a response with t2 and t3 to the middleman
+    - The middleman forwards the message to the sender
+    - The sender records packet t4, and saves the data
+    - This repeats 10 times
+6. For each result, the script will calculate travel delay with ((t2 - t1) + (t4 - t3)) / 2
+7. The script takes the median delay and called it `travelDelay`
+8. Begin recording in slow motion on the camera
+9. Now:
+    - The sender decides to display something on screen in X ms (X between 2000 and 3000ms) at time T
+    - Sender sends a message over the webserver indicating the travelDelay and a displayDelay of T - currentTime
+    - The receiver receives this, and calculates the future time it expects the event to happen at (displayDelay - travelDelay)
+    - These last 2 steps repeats every 100ms for the next second
+    - The receiver records the median expected timestamp
+    - Both the sender and the receiver display an indicator at the time they believe the indicator is meant to be displayed
 
 ### Passing Criterion
 1. Delay Std. Dev. < 8ms from the sender to the receiver
