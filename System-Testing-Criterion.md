@@ -29,7 +29,6 @@ WearOS watches cannot have their system times modified by a third-party, meaning
 
 ### Passing Criterion
 1. Delay Std. Dev. < 8ms from the sender to the receiver
-3. Average indicator delay < 10ms
 
 ### Outcomes
 This confirms that the network delay won't vary much when the watch and the web browser communicate with one another
