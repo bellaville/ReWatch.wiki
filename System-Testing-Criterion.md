@@ -8,35 +8,31 @@ Before moving forward with the program, we must know statistics about our watch 
 WearOS watches cannot have their system times modified by a third-party, meaning synching times between the server, the watch and the web browser can result in incorrect results.
 
 ### Pre-Testing Requirements
-- Capable camera (240Hz +)
-- WearOS Watch
-- Web Browsing Touch Screen Device
-    - Must have Bluetooth
+- Middleman Server with Python and Dependencies
+- 2 external devices with access to
+- Wifi Connection
 
 ### Test Steps
-1. Connect the WearOS watch via Bluetooth to the web browsing device
-2. Begin measuring time on the web browsing device
-3. Send a message over Bluetooth from the web browsing device to the watch
-4. On receipt by the wacth, have the watch send a return message to the web browsing device
-5. On receipt by the web browser, stop recording the time and note the delay
-6. Rerun steps 2-5 9 more times
-7. Rerun steps 2-6, but this time have the watch be the sender of the message
-8. Note down the average and standard deviation delay from both the watch and browser
-9. Point the camera at both devices and begin recording
-10. Send a message from the browser informing the watch to take an action in 2 seconds, along with the average RTT from the browser as observed earlier
-11. On receipt by the watch, wait for the time delay sent by the browser minus the RTT / 2
-12. Have both the browser and watch screen display an indicator after the specified delay for 1 second
-13. Repeat steps 10-12 4 more times
-14. Stop recording
-15. Note down the delay between the two indicators appearing as per the recorded video
+1. Connect the WearOS watch, web browsing device, and server onto the same Wi-Fi connection
+2. Start the middleman web server script `TimeSyncPassthrough.py`
+3. By checking the output of the script, enter the specified `IP:Port` into the a web browsing device
+4. In the second web browsing device, enter `IP:Port/sender`
+5. Press "begin"
+    a. The sender measures time t1, and sends a message to the middleman server
+    b. The middleman receives the websocket, and forwards it to the receiver
+    c. The receiver gets it and records time t2
+    d. The receiver records time t3, and sends a response with t2 and t3 to the middleman
+    e. The middleman forwards the message to the sender
+    f. The sender records packet t4, and saves the data
+    g. This repeats 10 times
+6. For each result, calculate travel delay with ((t2 - t1) + (t4 - t3)) / 2
 
 ### Passing Criterion
-1. Average RTT < 20ms from both the watch and the browser
-2. RTT Std. Dev. < 8ms from both the watch and the browser
+1. Delay Std. Dev. < 8ms from the sender to the receiver
 3. Average indicator delay < 10ms
 
 ### Outcomes
-This provides confirmation that the two systems can be synced accurately, and thus that reaction time movement data can be meaningfully observed and utilized in testing
+This confirms that the network delay won't vary much when the watch and the web browser communicate with one another
 
 ## 2. Stationary Accelerometer Accuracy
 
