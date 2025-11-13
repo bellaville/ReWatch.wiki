@@ -2,7 +2,10 @@
 * Android Studio (2025.2.1 or newer)
 * Android 16.0 "Baklava" (API Level 36 or newer)
 * Android SDK Platform-Tools (36.0.0 or newer)
+* Android SDK Command-line Tools (latest)
 * Android Emulator (if no physical watch) (36.2.12 or newer)
+* NDK (Side by side)
+* CMake
 
 # Steps
 1. Clone the git repo to your system (https://github.com/bellaville/ReWatch.git)
