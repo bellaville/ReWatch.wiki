@@ -23,6 +23,12 @@
 
 **Description:** Upon the user getting up to walk around with the smart watch, the clinician will begin gait analysis. As seen in sequence 2.2, the watch will observe the state change, and will begin collecting data as a result
 
+## 2.4 Web Client and Watch Time Sync
+<img width="643" height="771" alt="SYSC4907TimeSynching" src="https://github.com/user-attachments/assets/ed6b0291-afd5-4b96-912c-12643b1cffe7" />
+
+**Description:** The web client and the watch use a handshake similar to PTP to establish a shared time delay despite differences in their internal clocks
+
+
 # 3.0 Class Diagrams
 
 # 4.0 Model Diagrams
