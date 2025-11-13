@@ -67,7 +67,7 @@ No published results exist on the accuracy of the Galaxy Watch 7 accelerometer. 
 ### Outcomes
 The first 4 criterion ensure overall low readings from the watch accelerometers regardless of direction. Meanwhile, the 5th criterion tries to ensure that the acceleration is not skewed in any direction for each of the sensors. This would mean that, statically, the watch accelerometer appears accurate.
 
-## 3 Drop Accelerometer Accuracy
+## 3. Drop Accelerometer Accuracy
 
 ### Background
 No published results exist on the accuracy of the Galaxy Watch 7 accelerometer. Checking the readings at a predictable acceleration can give a reference point of the accuracy of these measurements.
@@ -92,7 +92,7 @@ No published results exist on the accuracy of the Galaxy Watch 7 accelerometer. 
 ### Outcomes
 These criterion ensure that the watch is correctly able to detect total applied acceleration on it, which helps confirms the accuracy of the sensors in applications such as wrist movements
 
-## 4 Oscillation Accelerometer Accuracy
+## 4. Oscillation Accelerometer Accuracy
 
 ### Background
 No published results exist on the accuracy of the Galaxy Watch 7 accelerometer. Checking the readings during predictable movements can help assess it's efficacy.
