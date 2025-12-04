@@ -33,6 +33,11 @@
 
 **Description:** This diagram outlines how customization settings are submitted, how memorization and comparison rounds are delivered, and how results are generated and returned to the user.
 
+## 2.6 User Access
+<img width="623" height="624" alt="User_Login_ReWatch drawio" src="https://github.com/user-attachments/assets/5f6e1c32-631f-42ca-bd1c-91759ce87f6e" />
+
+**Description:** This diagram shows an overview of how users are able to access the web app and how the system handles the login and signup process.
+
 # 3.0 Class Diagrams
 
 # 4.0 Model Diagrams
